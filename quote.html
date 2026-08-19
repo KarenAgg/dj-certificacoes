@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Request a Quote — Agg Translations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ TOPBAR ============ -->
+<div class="topbar">
+  <div class="shell topbar-inner">
+    <a href="index.html" class="brand" style="display:flex;">
+      <svg class="brand-mark" viewBox="0 0 34 34" fill="none">
+        <circle cx="17" cy="17" r="16" fill="#0B1830"/>
+        <circle cx="17" cy="17" r="12.5" stroke="#C9A227" stroke-width="1.1" stroke-dasharray="1.6 2.2"/>
+        <path d="M11.5 17.3L15 21L23 12.5" stroke="#C9A227" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div>
+        <div class="brand-name">Agg Translations</div>
+        <span class="brand-sub">Certified Translations</span>
+      </div>
+    </a>
+    <nav class="mainnav">
+      <a href="index.html" class="navlink ">Home</a>
+      <a href="services.html" class="navlink ">Services &amp; Pricing</a>
+      <a href="how-it-works.html" class="navlink ">How It Works</a>
+      <a href="about.html" class="navlink ">About</a>
+      <a href="faq.html" class="navlink ">FAQ / Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="quote.html" class="btn btn-gold btn-sm">Request a Quote</a>
+    </div>
+  </div>
+</div>
+
+
+<section class="page-hero" style="padding-bottom:0;">
+  <div class="shell">
+    <div class="eyebrow">Request a Quote</div>
+    <h1 style="font-size:32px;">Tell us about your document</h1>
+    <p class="lead">No payment required at this step. Michele will personally review your document and reply by email within 1 business day with a price and turnaround time.</p>
+  </div>
+</section>
+
+<section class="tight">
+  <div class="shell">
+    <div class="quote-layout">
+
+      <!-- FORM -->
+      <form class="form-card" id="quote-form">
+        <h3>Your details</h3>
+        <div class="field-row">
+          <div class="field">
+            <label>Full name</label>
+            <input type="text" name="name" required placeholder="Your name">
+          </div>
+          <div class="field">
+            <label>Email</label>
+            <input type="email" name="email" required placeholder="you@email.com">
+          </div>
+        </div>
+        <div class="field">
+          <label>Phone <span class="opt">(optional)</span></label>
+          <input type="tel" name="phone" placeholder="+1 555 123 4567">
+        </div>
+
+        <h3 style="margin-top:32px;">Document details</h3>
+        <div class="field-row">
+          <div class="field">
+            <label>Document type</label>
+            <select name="document_type" required>
+              <option value="">Select…</option>
+              <option>Birth Certificate</option>
+              <option>Marriage Certificate</option>
+              <option>Divorce Decree</option>
+              <option>Diploma</option>
+              <option>Academic Transcript</option>
+              <option>Driver's License</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Translate from</label>
+            <select name="source_language" required>
+              <option value="">Select…</option>
+              <option>Portuguese</option>
+              <option>Spanish</option>
+              <option>French</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Message <span class="opt">(optional)</span></label>
+          <textarea name="message" placeholder="Anything Michele should know — deadline, purpose of the translation, number of pages, etc."></textarea>
+        </div>
+
+        <div class="field">
+          <label>Attach your document <span class="opt">(optional — you can also send it later by email)</span></label>
+          <div class="dropzone" id="dropzone">
+            <svg width="36" height="36" viewBox="0 0 36 36" fill="none" style="margin:0 auto;"><rect x="6" y="6" width="24" height="24" rx="4" stroke="#0B1830" stroke-width="1.4"/><path d="M18 12v12M13 17l5-5 5 5" stroke="#C9A227" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <p class="dz-title">Click to upload or drag & drop</p>
+            <p class="dz-sub">PDF, JPG or PNG · up to 15MB</p>
+          </div>
+          <input type="file" name="file" id="file-input" accept=".pdf,.jpg,.jpeg,.png" style="display:none;">
+          <div class="file-chip" id="file-chip">
+            <div class="file-chip-left"><span id="file-name">📄 document.pdf</span></div>
+            <button type="button" class="remove-file" id="remove-file">Remove</button>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-gold btn-block" style="margin-top:24px;" id="submit-btn">
+          Send Quote Request →
+        </button>
+        <p id="form-error" style="display:none; color:#B3432B; font-size:13px; margin-top:12px;"></p>
+
+        <div class="form-success" id="form-success">
+          <svg width="52" height="52" viewBox="0 0 52 52" fill="none"><circle cx="26" cy="26" r="25" stroke="#3F6B4E" stroke-width="1.6"/><path d="M17 27L23 33L36 19" stroke="#3F6B4E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Request sent!</h3>
+          <p>Check your email for a confirmation — Michele will reply personally within 1 business day with your quote.</p>
+        </div>
+      </form>
+
+      <!-- SIDEBAR -->
+      <div class="aside-card">
+        <h4>What happens next</h4>
+        <div class="aside-step"><span class="num mono">01</span><p>You submit this form — no payment needed.</p></div>
+        <div class="aside-step"><span class="num mono">02</span><p>Michele reviews your document personally.</p></div>
+        <div class="aside-step"><span class="num mono">03</span><p>You get an email with the exact price and next steps.</p></div>
+        <p class="aside-note">🔒 Your document is sent securely and is only used to prepare your quote.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="shell">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand-name">Agg Translations</div>
+        <p>Certified document translations for immigrants, students, and families building a life in the United States.</p>
+      </div>
+      <div class="foot-col"><h5>Company</h5><a href="about.html">About</a><a href="how-it-works.html">How It Works</a><a href="services.html">Pricing</a><a href="faq.html">FAQ</a></div>
+      <div class="foot-col"><h5>Documents</h5><a href="services.html">Birth Certificate</a><a href="services.html">Diploma</a><a href="services.html">Marriage Certificate</a><a href="services.html">All documents</a></div>
+      <div class="foot-col"><h5>Legal</h5><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; 2026 Agg Translations. All rights reserved.</span>
+      <span>Certified translations accepted nationwide in the U.S.</span>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+
+
+</body>
+</html>
