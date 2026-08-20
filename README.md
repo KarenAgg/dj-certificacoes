@@ -5,7 +5,11 @@ flow for certified document translation.
 
 > **Status:** in development — not yet live.
 
-🔗 **Live Preview:** [https://karenagg.github.io/dj-certificacoes/](https://karenagg.github.io/dj-certificacoes/)
+# 🔗 **Live Preview:** [https://karenagg.github.io/dj-certificacoes/]
+
+**[Live Preview →](https://karenagg.github.io/dj-certificacoes/)**
+
+> > > > > > > 7db3fd71924b35210b6a652333b58cad68e34c21
 
 ![Site preview](docs/preview.png)
 
@@ -45,11 +49,11 @@ submission to actually go through. The API URL is set in
 
 ## Color palette
 
-| Color | Hex | Usage |
-|---|---|---|
-| Navy | `#0B1830` | text, header, footer |
-| Gold | `#C9A227` | highlights, CTAs |
-| Paper | `#F6F3EC` | background |
+| Color | Hex       | Usage                |
+| ----- | --------- | -------------------- |
+| Navy  | `#0B1830` | text, header, footer |
+| Gold  | `#C9A227` | highlights, CTAs     |
+| Paper | `#F6F3EC` | background           |
 
 ## Next steps
 
