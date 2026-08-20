@@ -5,7 +5,7 @@ de orçamento para tradução certificada de documentos.
 
 > **Status:** em desenvolvimento — ainda não publicado.
 
-🔗 **Live Preview:** [_](https://karenagg.github.io/dj-certificacoes/)
+**[Live Preview →](https://karenagg.github.io/dj-certificacoes/)**
 
 ![Preview do site](docs/preview.png)
 
