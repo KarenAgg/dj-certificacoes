@@ -1,59 +1,57 @@
 # Agg Translations — Website
 
-Site institucional da Agg Translations, com formulário de solicitação
-de orçamento para tradução certificada de documentos.
+A business website for Agg Translations, featuring a quote request
+flow for certified document translation.
 
-> **Status:** em desenvolvimento — ainda não publicado.
+> **Status:** in development — not yet live.
 
-🔗 **Live Preview:** _(em breve — será adicionado aqui assim que o
-GitHub Pages estiver ativado)_
+🔗 **Live Preview:** [https://karenagg.github.io/dj-certificacoes/](https://karenagg.github.io/dj-certificacoes/)
 
-![Preview do site](docs/preview.png)
+![Site preview](docs/preview.png)
 
 ## Stack
 
-- HTML5 + CSS3 (sem framework)
-- JavaScript vanilla
-- Fontes: Source Serif 4, Inter, IBM Plex Mono (Google Fonts)
+- HTML5 + CSS3 (no framework)
+- Vanilla JavaScript
+- Fonts: Source Serif 4, Inter, IBM Plex Mono (Google Fonts)
 
-## Estrutura
+## Structure
 
 ```
 agg-site/
 ├── index.html          # Home
-├── services.html         # Serviços & Preços
-├── how-it-works.html      # Como Funciona
-├── quote.html               # Solicitar Orçamento (formulário)
-├── about.html                 # Sobre
-├── faq.html                    # FAQ & Contato
+├── services.html         # Services & Pricing
+├── how-it-works.html      # How It Works
+├── quote.html               # Request a Quote (form)
+├── about.html                 # About
+├── faq.html                    # FAQ & Contact
 ├── css/
 │   └── styles.css
 └── js/
     └── script.js
 ```
 
-## Como visualizar localmente
+## Running locally
 
-Não precisa de servidor — é só abrir o `index.html` direto no navegador
-(duplo clique, ou clique direito → Abrir com → navegador).
+No server needed — just open `index.html` directly in a browser
+(double-click, or right-click → Open with → browser).
 
-## Formulário de orçamento
+## Quote form
 
-O `quote.html` envia os dados via `fetch()` para um backend separado
-(repositório `agg-quote-backend`), que precisa estar rodando para o
-envio funcionar. A URL da API está configurada em `js/script.js`,
-na constante `QUOTE_API_URL`.
+`quote.html` submits data via `fetch()` to a separate backend
+(`agg-quote-backend` repo), which needs to be running for the
+submission to actually go through. The API URL is set in
+`js/script.js`, in the `QUOTE_API_URL` constant.
 
-## Paleta
+## Color palette
 
-| Cor | Hex | Uso |
+| Color | Hex | Usage |
 |---|---|---|
-| Navy | `#0B1830` | textos, header, footer |
-| Gold | `#C9A227` | destaques, CTAs |
-| Paper | `#F6F3EC` | fundo |
+| Navy | `#0B1830` | text, header, footer |
+| Gold | `#C9A227` | highlights, CTAs |
+| Paper | `#F6F3EC` | background |
 
-## Próximos passos
+## Next steps
 
-- [ ] Publicar o site (GitHub Pages ou similar)
-- [ ] Publicar o backend do formulário e atualizar `QUOTE_API_URL`
-- [ ] Ajustes finais de conteúdo com a Michele
+- [ ] Deploy the quote backend and update `QUOTE_API_URL`
+- [ ] Final content review with the client
