@@ -5,11 +5,7 @@ flow for certified document translation.
 
 > **Status:** in development — not yet live.
 
-# 🔗 **Live Preview:** [https://karenagg.github.io/dj-certificacoes/]
-
 **[Live Preview →](https://karenagg.github.io/dj-certificacoes/)**
-
-> > > > > > > 7db3fd71924b35210b6a652333b58cad68e34c21
 
 ![Site preview](docs/preview.png)
 
