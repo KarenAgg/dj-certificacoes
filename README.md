@@ -5,6 +5,11 @@ de orçamento para tradução certificada de documentos.
 
 > **Status:** em desenvolvimento — ainda não publicado.
 
+🔗 **Live Preview:** _(em breve — será adicionado aqui assim que o
+GitHub Pages estiver ativado)_
+
+![Preview do site](docs/preview.png)
+
 ## Stack
 
 - HTML5 + CSS3 (sem framework)
